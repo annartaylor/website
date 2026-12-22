@@ -35,6 +35,18 @@
 			.media-row .col p {
 				margin-bottom: 0.4em;
 			}
+			/* Placeholder tile for talks without a photo yet */
+			.media-row .media-box .placeholder {
+				position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+				display: flex; flex-direction: column; align-items: center; justify-content: center;
+				background: linear-gradient(135deg, #1a1a2e 0%, #8b1a4a 100%);
+				color: #fff; text-align: center; padding: 1em;
+			}
+			.placeholder .ph-icon { font-size: 2.2em; margin-bottom: 0.3em; }
+			.placeholder .ph-text { font-weight: 600; font-size: 1.05em; }
+			.tag { display: inline-block; background: #1a1a2e; color: #fff; border-radius: 4px; padding: 0 0.5em; font-size: 0.75em; margin-right: 0.3em; vertical-align: middle; }
+			/* Caption sits under the media */
+			.media-row .media-box + p { margin-top: 0.7em; }
 			/* Space between rows */
 			.media-row {
 				margin-bottom: 2.5em;
@@ -78,71 +90,59 @@
 In addition to creating visualizations, I present my research regularly at professional meetings.
 </p>
 
-<h3>Invited Talks</h3>
-<ul>
-    <li>
-        <b>Evaporating Worlds Workshop</b>, Sexten, Italy — June 2026<br>
-        "Exploring atmospheric escape from water-rich sub-Neptunes with full-atmosphere models"
-    </li>
-    <li>
-        <b>Stars &amp; Planet Formation Group Meeting</b>, University of Michigan — February 2025<br>
-        "Exploring atmospheric escape from hot-Jupiters with full-atmosphere models"
-    </li>
-</ul>
-
-<h3>Contributed Talks</h3>
-<ul>
-    <li>
-        <b>Exoplanets 6 Conference</b> — June–July 2026<br>
-        "Exploring atmospheric escape from water-rich sub-Neptunes with full-atmosphere models"
-    </li>
-    <li>
-        <b>Exoplanet Atmospheres 2026</b> — March 2026<br>
-        "Exploring atmospheric escape from hot-Jupiters and water-rich sub-Neptunes with full-atmosphere models"
-        [<a href="https://ui.adsabs.harvard.edu/abs/2026ASTCS..1130204T/abstract" target="_blank">Abstract</a>]
-    </li>
-    <li>
-        <b>American Astronomical Society</b> — January 2026<br>
-        "Exploring atmospheric escape from hot-Jupiters and water-rich sub-Neptunes with full-atmosphere models"
-        [<a href="https://ui.adsabs.harvard.edu/abs/2026AAS...24715202T/abstract" target="_blank">Abstract</a>]
-    </li>
-</ul>
-
-<h3>Conference Photos</h3>
-
+<h3>Recent Talks</h3>
 <div class="flex flex-3 media-row">
     <div class="col col3 first">
-        <p><b>Exoplanets 6</b>, Porto — Contributed talk on atmospheric escape from water-rich sub-Neptunes (June–July 2026).</p>
         <div class="media-box">
             <img src="images/exoplanets6_2026.jpg" alt="Anna Taylor presenting at Exoplanets 6 in Porto, 2026" />
         </div>
+        <p><b>Exoplanets 6</b>, Porto &mdash; <span class="tag">Contributed talk</span> June&ndash;July 2026<br><i>&ldquo;Exploring atmospheric escape from water-rich sub-Neptunes with full-atmosphere models&rdquo;</i></p>
     </div>
     <div class="col col3">
-        <p><b>Evaporating Worlds Workshop</b>, Sexten, Italy — Invited talk on helium escape from water-rich sub-Neptunes (June 2026).</p>
         <div class="media-box">
-            <img src="images/evaporating_worlds_2026.jpg" alt="Anna Taylor presenting at Evaporating Worlds Workshop in Sexten, Italy, 2026" />
+            <img src="images/evaporating_worlds_2026.jpg" alt="Anna Taylor presenting at the Evaporating Worlds Workshop in Sexten, Italy, 2026" />
         </div>
+        <p><b>Evaporating Worlds Workshop</b>, Sexten, Italy &mdash; <span class="tag">Invited talk</span> June 2026<br><i>&ldquo;Exploring atmospheric escape from water-rich sub-Neptunes with full-atmosphere models&rdquo;</i></p>
     </div>
-    <div class="col col3"></div>
+    <div class="col col3">
+        <div class="media-box">
+            <img src="images/exoatmo_2026.webp" alt="Anna Taylor presenting at Exoplanet Atmospheres 2026" />
+        </div>
+        <p><b>Exoplanet Atmospheres 2026</b> &mdash; <span class="tag">Contributed talk</span> March 2026<br><i>&ldquo;Exploring atmospheric escape from hot-Jupiters and water-rich sub-Neptunes with full-atmosphere models&rdquo;</i> [<a href="https://ui.adsabs.harvard.edu/abs/2026ASTCS..1130204T/abstract" target="_blank">Abstract</a>]</p>
+    </div>
 </div>
 
 <div class="flex flex-3 media-row">
     <div class="col col3 first">
-        <p><b>ExoClimes</b> – Poster on my multi-species atmospheric escape model with excited hydrogen and helium.</p>
         <div class="media-box">
-            <img src="images/exoclimes_poster.jpg"
-                 alt="" />
+            <img src="images/aas_2026.jpg" alt="Anna Taylor presenting at the January 2026 AAS meeting" />
         </div>
+        <p><b>American Astronomical Society</b> &mdash; <span class="tag">Contributed talk</span> January 2026<br><i>&ldquo;Exploring atmospheric escape from hot-Jupiters and water-rich sub-Neptunes with full-atmosphere models&rdquo;</i> [<a href="https://ui.adsabs.harvard.edu/abs/2026AAS...24715202T/abstract" target="_blank">Abstract</a>]</p>
     </div>
     <div class="col col3">
-        <p><b>DPS/EPSC</b> – Oral presentation on coupling lower/middle atmosphere models to a 1D hydrodynamic escape code.</p>
         <div class="media-box">
-            <img src="images/dps_talk.jpg"
-                 alt="" />
+            <img src="images/galileo_circle_2026.jpg" alt="Anna Taylor speaking at the 2026 Galileo Circle Scholars Celebration" />
         </div>
+        <p><b>Galileo Circle Scholars Celebration</b>, University of Arizona &mdash; <span class="tag">Invited talk</span> 2026<br>Talk on exoplanets to College of Science scholars and supporters.</p>
+    </div>
+    <div class="col col3"></div>
+</div>
+
+<h3>Earlier Presentations</h3>
+<div class="flex flex-3 media-row">
+    <div class="col col3 first">
+        <div class="media-box">
+            <img src="images/exoclimes_poster.jpg" alt="" />
+        </div>
+        <p><b>ExoClimes</b> &ndash; Poster on my multi-species atmospheric escape model with excited hydrogen and helium.</p>
     </div>
     <div class="col col3">
-        <p><b>AER Workshop</b> – Talk introducing models for He&nbsp;I equivalent width across four exoplanets.</p>
+        <div class="media-box">
+            <img src="images/dps_talk.jpg" alt="" />
+        </div>
+        <p><b>DPS/EPSC</b> &ndash; Oral presentation on coupling lower/middle atmosphere models to a 1D hydrodynamic escape code.</p>
+    </div>
+    <div class="col col3">
         <div class="media-box">
             <iframe
               src="https://www.youtube.com/embed/RF3B-gjVgZo"
@@ -152,30 +152,28 @@ In addition to creating visualizations, I present my research regularly at profe
               allowfullscreen>
             </iframe>
         </div>
+        <p><b>AER Workshop</b> &ndash; Talk introducing models for He&nbsp;I equivalent width across four exoplanets.</p>
     </div>
 </div>
 
-<h3>Earlier Presentations</h3>
-
-<!-- Row 1 -->
 <div class="flex flex-3 media-row">
     <div class="col col3 first">
-        <p><b>Exoplanets 5</b> – Poster on HD&nbsp;209458b He&nbsp;I absorption presented in Leiden, Netherlands.</p>
         <div class="media-box">
             <a href="generic.html" class="link"><img src="images/exo5.png" alt="" /></a>
         </div>
+        <p><b>Exoplanets 5</b> &ndash; Poster on HD&nbsp;209458b He&nbsp;I absorption presented in Leiden, Netherlands.</p>
     </div>
     <div class="col col3">
-        <p><b>McCormick Award</b> – Presenting with Dr. John Blondin and NASA Goddard upon receiving the NCSU Physics Department undergraduate research award.</p>
         <div class="media-box">
             <a href="generic.html" class="link"><img src="images/mccormick.png" alt="" /></a>
         </div>
+        <p><b>McCormick Award</b> &ndash; Presenting with Dr. John Blondin and NASA Goddard upon receiving the NCSU Physics Department undergraduate research award.</p>
     </div>
     <div class="col col3">
-        <p><b>AAS Meeting</b> – Presenting stellar chromosphere research at my first American Astronomical Society Meeting.</p>
         <div class="media-box">
             <a href="generic.html" class="link"><img src="images/AAS.jpg" alt="" /></a>
         </div>
+        <p><b>AAS Meeting</b> &ndash; Presenting stellar chromosphere research at my first American Astronomical Society Meeting.</p>
     </div>
 </div>
 
@@ -184,32 +182,32 @@ In addition to creating visualizations, I present my research regularly at profe
 <!-- Row 2 -->
 <div class="flex flex-3 media-row">
     <div class="col col3 first">
-        <p><b>M33 X-7 Visualization</b> – Black hole binary visualization for the NC State Libraries contest — won our category!</p>
         <div class="media-box">
             <a href="generic.html" class="link"><img src="images/Graphics-Taylor.gif" alt="" /></a>
         </div>
+        <p><b>M33 X-7 Visualization</b> – Black hole binary visualization for the NC State Libraries contest — won our category!</p>
     </div>
     <div class="col col3">
-        <p><b>Draco Binary Visualization</b> – Representation of a Draco binary system, made for a collaborator of Dr. Blondin at the University of Virginia.</p>
         <div class="media-box">
             <a href="generic.html" class="link"><img src="images/test5.png" alt="" /></a>
         </div>
+        <p><b>Draco Binary Visualization</b> – Representation of a Draco binary system, made for a collaborator of Dr. Blondin at the University of Virginia.</p>
     </div>
     <div class="col col3">
-        <p><b>NCSU Research Symposium</b> – Presenting a research poster at the NCSU Undergraduate Research Symposium, April 2022.</p>
         <div class="media-box">
             <a href="generic.html" class="link"><img src="images/poster.jpg" alt="" /></a>
         </div>
+        <p><b>NCSU Research Symposium</b> – Presenting a research poster at the NCSU Undergraduate Research Symposium, April 2022.</p>
     </div>
 </div>
 
 <!-- Row 3 -->
 <div class="flex flex-3 media-row">
     <div class="col col3 first">
-        <p><b>Supernova Remnant Visualization</b> – Representation of an evolved supernova remnant, made for Dr. Stephen Reynolds.</p>
         <div class="media-box">
             <a href="generic.html" class="link"><img src="images/spinner.gif" alt="" /></a>
         </div>
+        <p><b>Supernova Remnant Visualization</b> – Representation of an evolved supernova remnant, made for Dr. Stephen Reynolds.</p>
     </div>
     <div class="col col3"></div>
     <div class="col col3"></div>
