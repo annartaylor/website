@@ -35,6 +35,9 @@
 				text-align: center;
 				font-size: 0.9em;
 			}
+			.wide-fig { margin: 0 0 2em 0; text-align: center; }
+			.wide-fig img { width: 100%; height: auto; background: #fff; }
+			.wide-fig figcaption { font-size: 0.9em; margin-top: 0.4em; }
 		</style>
 	</head>
 	<body class="subpage">
@@ -71,10 +74,66 @@
 								
 								<p>I study the upper atmospheres of exoplanets, with a focus on how stellar radiation and atmospheric composition drive atmospheric escape. I am particularly interested in helium and hydrogen spectral lines, which allow us to observe atmospheric outflows during planetary transits.</p>
 								
-								<h3>Current Project: Comparative Atmospheric Escape Across Four Exoplanets</h3>
+								<h3>Latest Work: Molecular Escape from Sub-Neptune Atmospheres</h3>
 <p>
-I am currently extending my atmospheric escape model to a comparative study of four planets:
-HD&nbsp;189733b, HD&nbsp;209458b, HD&nbsp;149026b, and GJ&nbsp;1214b. This project uses the same
+Many sub-Neptunes orbiting M dwarfs appear to have metal-enriched, water-bearing atmospheres, and molecules in them can survive up to where an escaping wind is launched.
+I simulate hydrodynamic escape from three of these planets, GJ&nbsp;1214b, GJ&nbsp;3470b, and GJ&nbsp;3090b, with an updated ion&ndash;molecule water chemistry network and infrared cooling from
+H<sub>2</sub>O, OH, OH<sup>+</sup>, and H<sub>3</sub>O<sup>+</sup>. The lower boundary of each model comes from photochemical models of the lower and middle atmosphere, at metallicities consistent with JWST and ground-based constraints.
+</p>
+<ul>
+    <li><b>Metallicity can push escape in opposite directions.</b> It slightly increases mass loss and He&nbsp;I absorption on GJ&nbsp;3470b and GJ&nbsp;3090b, but weakens escape on GJ&nbsp;1214b.</li>
+    <li><b>Water chemistry helps explain the observations.</b> GJ&nbsp;1214b is consistent with a suppressed He&nbsp;I signal, GJ&nbsp;3090b with the JWST detection, and GJ&nbsp;3470b with some of the observations.</li>
+    <li><b>The lower atmosphere matters.</b> Realistic boundary conditions change mass-loss rates and upper atmosphere structure significantly compared to H/He-only models.</li>
+</ul>
+<p>&#128196; <a href="https://arxiv.org/abs/2612.35886" target="_blank" style="color: blue; text-decoration: underline;">Taylor, A. R., Koskinen, T. T., Huang, C., &amp; Lavvas, P. 2026, A&amp;A (accepted), "Molecular escape from sub-Neptune atmospheres constrained by JWST and He I 10830 &Aring;", arXiv:2612.35886</a></p>
+
+<h4>He I 10830 &Aring; predictions compared to observations</h4>
+<div class="flex flex-3 plot-row">
+    <div class="col align-center">
+        <div class="plot-box">
+            <a href="images/water_gj1214_he.png" target="_blank"><img src="images/water_gj1214_he.png" alt="Modeled He I transit spectra for GJ 1214b compared to data" /></a>
+        </div>
+        <p>GJ&nbsp;1214b: each added level of chemistry suppresses the signal; the 2000&times; solar model falls below the 2022 detection.</p>
+    </div>
+    <div class="col align-center">
+        <div class="plot-box">
+            <a href="images/water_gj3470_he.png" target="_blank"><img src="images/water_gj3470_he.png" alt="Modeled He I transit spectra for GJ 3470b compared to data" /></a>
+        </div>
+        <p>GJ&nbsp;3470b: the H/He and H<sub>2</sub> models overpredict the signal; the water chemistry models come much closer to the data.</p>
+    </div>
+    <div class="col align-center">
+        <div class="plot-box">
+            <a href="images/water_gj3090_he.png" target="_blank"><img src="images/water_gj3090_he.png" alt="Modeled He I signal for GJ 3090b compared to the JWST detection" /></a>
+        </div>
+        <p>GJ&nbsp;3090b: the H/He and H<sub>2</sub> models overpredict the JWST detection; the water chemistry models agree with it.</p>
+    </div>
+</div>
+
+<h4>Atmospheric structure</h4>
+<p>Temperature, outflow velocity, and density for models of increasing chemical complexity, with the mass-loss rate of each model in the legend.</p>
+<figure class="wide-fig">
+    <a href="images/water_gj1214_structure.png" target="_blank"><img src="images/water_gj1214_structure.png" alt="Temperature, velocity and density profiles for GJ 1214b" /></a>
+    <figcaption>GJ&nbsp;1214b</figcaption>
+</figure>
+<figure class="wide-fig">
+    <a href="images/water_gj3470_structure.png" target="_blank"><img src="images/water_gj3470_structure.png" alt="Temperature, velocity and density profiles for GJ 3470b" /></a>
+    <figcaption>GJ&nbsp;3470b</figcaption>
+</figure>
+<figure class="wide-fig">
+    <a href="images/water_gj3090_structure.png" target="_blank"><img src="images/water_gj3090_structure.png" alt="Temperature, velocity and density profiles for GJ 3090b" /></a>
+    <figcaption>GJ&nbsp;3090b</figcaption>
+</figure>
+
+<h4>Heating and cooling</h4>
+<figure class="wide-fig">
+    <a href="images/water_energy_terms.png" target="_blank"><img src="images/water_energy_terms.png" alt="Heating and cooling rates versus radius for the three planets" /></a>
+    <figcaption>Heating (solid) and cooling (dashed) rates for the three planets. Click any figure to enlarge.</figcaption>
+</figure>
+
+<h3>Previous Work: Comparative Atmospheric Escape Across Four Exoplanets</h3>
+<p>
+I extended my atmospheric escape model to a comparative study of four planets:
+HD&nbsp;189733b, HD&nbsp;209458b, HD&nbsp;149026b, and GJ&nbsp;1214b. This project used the same
 multi-species hydrodynamic framework to compute the temperature–velocity structure of each atmosphere
 and to predict the He&nbsp;I 10830&nbsp;Å transit signal, placing the planets on a common footing.
 Read more in our paper in the Astrophysical Journal below!
@@ -164,7 +223,7 @@ likely metal- and molecule-rich sub-Neptune.
     </div>
 </div>
 								<h3>HD 209458b: A Multi-Species Atmospheric Escape Model</h3>
-								<p>My recent work, published in <i>The Astrophysical Journal</i>, presents a self-consistent model of HD 209458b’s atmosphere. 
+								<p>My earlier work, published in <i>The Astrophysical Journal</i>, presents a self-consistent model of HD 209458b’s atmosphere. 
 								We couple a time-dependent, multi-species hydrodynamic escape code to a photochemical model of the lower and middle atmosphere, 
 								and update key atomic processes for excited hydrogen and helium.</p>
 								
